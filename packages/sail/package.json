@@ -128,7 +128,7 @@
 		"picospinner": "^3.1.2",
 		"rimraf": "^6.1.4",
 		"semver": "^7.8.6",
-		"simple-git": "^4.0.2",
+		"simple-git": "^4.1.0",
 		"sort-package-json": "2.14.0",
 		"std-env": "^4.3.0",
 		"ts-deepmerge": "^8.0.0",
