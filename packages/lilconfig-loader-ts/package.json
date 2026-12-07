@@ -47,7 +47,7 @@
 		"@microsoft/api-documenter": "^7.30.20",
 		"@microsoft/api-extractor": "^7.60.1",
 		"@types/node": "^26.6.6",
-		"concurrently": "^10.0.7",
+		"concurrently": "^10.1.0",
 		"generate-license-file": "^4.2.5",
 		"rimraf": "^6.1.4",
 		"typescript": "~6.0.3"
