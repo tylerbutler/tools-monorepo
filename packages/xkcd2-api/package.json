@@ -46,7 +46,7 @@
 		"@microsoft/api-extractor": "^7.60.1",
 		"@types/node": "^26.6.6",
 		"@vitest/coverage-v8": "^5.1.0",
-		"concurrently": "^10.0.7",
+		"concurrently": "^10.1.0",
 		"rimraf": "^6.1.4",
 		"sort-package-json": "*",
 		"typedoc": "^0.28.20",
